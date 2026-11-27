@@ -3,10 +3,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aromix</title>
+    <title>AROMIX | Alta Perfumería de Autor</title>
+    <!-- Fuentes de Google para un estilo editorial de lujo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Aromix</h1>
+
+    <!-- Fondo ambiental con partículas/destellos en CSS -->
+    <div class="ambient-glow"></div>
+
+    <!-- Navegación minimalista -->
+    <header class="navbar">
+        <div class="logo">ARO<span>MIX</span></div>
+        <nav class="nav-links">
+            <a href="#coleccion">Colección</a>
+            <a href="#notas">Esencias</a>
+            <a href="#filosofia">Atelier</a>
+        </nav>
+    </header>
+
+    <!-- Sección Principal (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle fade-up delay-1">ALTA PERFUMERÍA BOTÁNICA</p>
+            <h1 class="title fade-up delay-2">El arte invisible de dejar huella.</h1>
+            <p class="description fade-up delay-3">
+                Fragancias maceradas en pequeños lotes con extractos puros y maderas nobles. 
+                Descubre tu firma olfativa personalizada.
+            </p>
+            <div class="hero-actions fade-up delay-4">
+                <a href="#coleccion" class="btn-gold">Explorar Fragancias</a>
+            </div>
+        </div>
+
+        <!-- Frasco de perfume artístico creado 100% con CSS -->
+        <div class="hero-visual fade-up delay-3">
+            <div class="perfume-showcase">
+                <div class="aura-ring"></div>
+                <div class="css-bottle">
+                    <div class="bottle-cap"></div>
+                    <div class="bottle-neck"></div>
+                    <div class="bottle-body">
+                        <div class="bottle-liquid"></div>
+                        <div class="bottle-label">
+                            <span>N° 01</span>
+                            <strong>AROMIX</strong>
+                            <small>EXTRAIT DE PARFUM</small>
+                        </div>
+                        <div class="glass-reflection"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Fragancias (Solo exhibición y consulta) -->
+    <section id="coleccion" class="collection">
+        <div class="section-header">
+            <span class="tag">EDICIÓN LIMITADA</span>
+            <h2>Nuestra Selección</h2>
+        </div>
+
+        <div class="cards-grid">
+            <!-- Perfume 1 -->
+            <article class="perfume-card">
+                <div class="card-badge">Intenso</div>
+                <div class="scent-orb orb-amber"></div>
+                <h3>Oud & Ámbar</h3>
+                <p class="notes">Madera de Agar • Ámbar Gris • Vainilla de Madagascar</p>
+                <p class="card-desc">Una estela cálida, misteriosa y envolvente pensada para las noches inolvidables.</p>
+                <!-- Reemplaza el número en href con tu WhatsApp real -->
+                <a href="https://wa.me/506 7119 9874?text=Hola,%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20el%20perfume%20Oud%20%26%20%C3%81mbar" target="_blank" class="btn-outline">
+                    Consultar por WhatsApp
+                </a>
+            </article>
+
+            <!-- Perfume 2 -->
+            <article class="perfume-card featured">
+                <div class="card-badge">Insignia</div>
+                <div class="scent-orb orb-rose"></div>
+                <h3>Rosa Damascena</h3>
+                <p class="notes">Rosa Turca • Pimienta Rosa • Almizcle Blanco</p>
+                <p class="card-desc">El equilibrio perfecto entre la delicadeza floral y un carácter especiado audaz.</p>
+                <a href="https://wa.me/50600000000?text=Hola,%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20el%20perfume%20Rosa%20Damascena" target="_blank" class="btn-outline">
+                    Consultar por WhatsApp
+                </a>
+            </article>
+
+            <!-- Perfume 3 -->
+            <article class="perfume-card">
+                <div class="card-badge">Fresco</div>
+                <div class="scent-orb orb-citrus"></div>
+                <h3>Bergamota & Cedro</h3>
+                <p class="notes">Bergamota de Calabria • Cedro del Atlas • Vetiver</p>
+                <p class="card-desc">Frescura cítrica vibrante que evoluciona hacia un fondo amaderado limpio y elegante.</p>
+                <a href="https://wa.me/50600000000?text=Hola,%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20el%20perfume%20Bergamota%20%26%20Cedro" target="_blank" class="btn-outline">
+                    Consultar por WhatsApp
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Pirámide Olfativa Interactiva con Hover CSS -->
+    <section id="notas" class="olfactory-section">
+        <div class="section-header">
+            <span class="tag">ARQUITECTURA AROMÁTICA</span>
+            <h2>La Pirámide Olfativa</h2>
+            <p class="sub-info">Pasa el cursor sobre cada nivel para descubrir su evolución en tu piel</p>
+        </div>
+
+        <div class="pyramid-container">
+            <div class="pyramid-tier tier-top">
+                <h4>Notas de Salida</h4>
+                <p>La primera impresión. Cítricos vibrantes y especias ligeras que despiertan los sentidos durante los primeros 15 minutos.</p>
+            </div>
+            <div class="pyramid-tier tier-heart">
+                <h4>Notas de Corazón</h4>
+                <p>El alma del perfume. Flores exóticas, resinas y hierbas aromáticas que definen la personalidad de la fragancia por horas.</p>
+            </div>
+            <div class="pyramid-tier tier-base">
+                <h4>Notas de Fondo</h4>
+                <p>La memoria eterna. Maderas profundas, ámbar, cuero y almizcle que fijan el aroma en tu piel hasta por 24 horas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Filosofía / Asesoría -->
+    <section id="filosofia" class="atelier">
+        <div class="atelier-box">
+            <h2>Asesoría Olfativa Personalizada</h2>
+            <p>
+                No vendemos en masa. Cada cliente recibe atención directa para encontrar la esencia 
+                que mejor armoniza con su pH y estilo de vida. Escríbenos directamente y te guiaremos.
+            </p>
+            <a href="https://wa.me/50600000000?text=Hola,%20quisiera%20recibir%20asesor%C3%ADa%20para%20elegir%20un%20perfume" target="_blank" class="btn-gold">
+                Hablar con un Asesor en WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer minimalista -->
+    <footer>
+        <div class="footer-logo">AROMIX</div>
+        <p>© 2026 Alta Perfumería de Autor. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón Flotante Único de WhatsApp -->
+    <a href="https://wa.me/50600000000?text=Hola,%20vengo%20de%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n." 
+       class="whatsapp-float" 
+       target="_blank" 
+       aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" class="wa-icon">
+            <path d="M16 2.667c-7.36 0-13.333 5.973-13.333 13.333 0 2.347.613 4.64 1.773 6.667l-1.88 6.867 7.027-1.84c1.96 1.067 4.173 1.64 6.413 1.64 7.36 0 13.333-5.973 13.333-13.333s-5.973-13.334-13.333-13.334zm7.76 18.84c-.32.907-1.867 1.733-2.613 1.84-.693.107-1.573.147-2.533-.16-.587-.187-1.333-.44-2.293-.853-4.04-1.747-6.68-5.813-6.88-6.08-.2-.267-1.64-2.187-1.64-4.173s1.04-2.96 1.413-3.36c.373-.4.813-.507 1.08-.507.267 0 .533.013.773.013.253 0 .587-.093.92.707.347.827 1.173 2.867 1.28 3.08.107.213.173.467.027.747-.147.28-.213.453-.427.693-.213.24-.44.533-.627.72-.213.2-.44.413-.187.84.253.427 1.12 1.853 2.413 3 1.667 1.48 3.067 1.947 3.493 2.16.427.213.68.173.933-.107.253-.28 1.067-1.24 1.347-1.667.28-.427.56-.36.947-.213.387.147 2.467 1.16 2.893 1.373.427.213.707.32.813.493.107.174.107 1.014-.213 1.92z"/>
+        </svg>
+        <span class="wa-tooltip">¿Buscas un aroma? Escríbenos</span>
+    </a>
+
 </body>
 </html>
